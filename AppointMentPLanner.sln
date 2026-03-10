@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointMentPLanner.Presentation", "AppointMentPLanner\AppointMentPLanner.Presentation.csproj", "{8D07AD6C-8FD1-4233-B6A1-E0AD07D9E821}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointmentPlanner.Domain", "AppointmentPlanner.Domain\AppointmentPlanner.Domain.csproj", "{DF3AF474-03AC-44AC-A40B-A5AAF15900EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointmentPlanner.Application", "AppointmentPlanner.Application\AppointmentPlanner.Application.csproj", "{EA817D65-5DCE-4029-BE20-09B05CAE9F6F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppointmentPlanner.Infrastructure", "AppointmentPlanner.Infrastructure\AppointmentPlanner.Infrastructure.csproj", "{32D9A8CF-FE3C-4321-A438-34478866C25A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D07AD6C-8FD1-4233-B6A1-E0AD07D9E821}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D07AD6C-8FD1-4233-B6A1-E0AD07D9E821}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D07AD6C-8FD1-4233-B6A1-E0AD07D9E821}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D07AD6C-8FD1-4233-B6A1-E0AD07D9E821}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF3AF474-03AC-44AC-A40B-A5AAF15900EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF3AF474-03AC-44AC-A40B-A5AAF15900EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF3AF474-03AC-44AC-A40B-A5AAF15900EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF3AF474-03AC-44AC-A40B-A5AAF15900EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA817D65-5DCE-4029-BE20-09B05CAE9F6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA817D65-5DCE-4029-BE20-09B05CAE9F6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA817D65-5DCE-4029-BE20-09B05CAE9F6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA817D65-5DCE-4029-BE20-09B05CAE9F6F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32D9A8CF-FE3C-4321-A438-34478866C25A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32D9A8CF-FE3C-4321-A438-34478866C25A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32D9A8CF-FE3C-4321-A438-34478866C25A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32D9A8CF-FE3C-4321-A438-34478866C25A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8AB900E9-9454-4C95-87B0-33BBED69A6CD}
+	EndGlobalSection
+EndGlobal
